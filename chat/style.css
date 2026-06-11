@@ -1,0 +1,133 @@
+:root {
+  --yb-navy: #002340;
+  --yb-lime: #B4FF00;
+}
+
+body * {
+  font-family: sans-serif !important;
+}
+
+/* Header */
+
+body::before {
+  content: "Yettel Bank";
+  display: block;
+  background: var(--yb-navy);
+  color: var(--yb-lime);
+  padding: 20px;
+  font-size: 24px;
+  text-align: center;
+  font-weight: bold;
+}
+
+/* Login page */
+
+body * button.lhnFormButton,
+body * button.start-chat {
+  background-color: var(--yb-navy);
+  color: var(--yb-lime);
+  font-size: .9em;
+  display: block;
+  border-radius: 5em;
+  text-transform: none;
+  width: 300px;
+  height: auto;
+  line-height: 1em;
+  padding: .8em 1em;
+  margin: auto;
+  float: none;
+  position: absolute;
+  bottom: 1em;
+  left: 50%;
+  transform: translate(-50%, 0);
+}
+
+body * div.lhnQueueInfo {
+  background-color: var(--yb-navy);
+  color: var(--yb-lime);
+}
+
+body * span.lhnRequired {
+  display: none;
+  font-weight: 400;
+}
+
+body * label.lhnLabel {
+  font-weight: 400;
+  text-transform: none;
+}
+
+body * textarea.lhnInput {
+  padding-top: 8px;
+  padding-bottom: 8px;
+}
+
+/* Chat page */
+
+body * div.lhnQueueInfo {
+  color: var(--yb-lime);
+  background: var(--yb-navy);
+}
+
+button.hocChatTimeoutAccept + button.hocChatTimeoutDecline {
+  margin-left: 1em;
+}
+
+body * .hocChatTimeout button {
+  width: auto;
+  margin: 1em 0;
+  padding: .2em 1em;
+  box-sizing: content-box;
+  text-indent: 0;
+  border-radius: 5px;
+  border: .5px solid var(--yb-navy);
+  color: var(--yb-navy);
+}
+
+/*
+body * .hocChatTimeout button::after {
+  content: "X";
+  font-size: 18px;
+  line-height: 40px;
+  width: 40px;
+  height: 40px;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+body * .hocChatTimeout button.hocChatTimeoutAccept::after {
+  background: green;
+}
+
+body * .hocChatTimeout button.hocChatTimeoutDecline::after {
+  background: red;
+}
+*/
+
+body * .lhnChatActionsMenu {
+  padding: 0 .5em;
+}
+
+body * #lhnChatMessageBox {
+  padding: .2em .4em .2em 0;
+}
+
+body * #lhnChatMessage {
+  padding: .2em .4em;
+}
+
+body * button.lhnSendButton {
+  color: var(--yb-lime) !important;
+  background: var(--yb-navy) !important;
+  font-size: .8em !important;;
+  border-radius: 5em;
+  padding: .8em 1em;
+  margin: 0;
+}
+
+/* Offline */
+
+body * .lhnOfflineSuccess {
+  margin: 1em 0;
+}
